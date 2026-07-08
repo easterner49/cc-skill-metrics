@@ -68,15 +68,6 @@ and each invoked skill/agent appears as a separate run — nothing is hidden or
 folded. Agent runs are labeled `agent:<type>` (e.g. `agent:Explore`). Summing
 the runs gives the true total with no double-counting.
 
-## How it differs from existing tools
-
-[ccusage](https://github.com/ryoppippi/ccusage),
-[Claude-Code-Usage-Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor),
-and ccflare report per-session / daily / per-model usage. Claude Code's
-built-in `/usage` attributes usage to skills only as percentages. This plugin
-is the per-run view: each skill invocation with its own token, turn, and
-duration numbers, plus a persistent history log.
-
 ## Notes
 
 - Logs are written to the **project's** `.claude/` directory (one history per
