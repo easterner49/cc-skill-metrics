@@ -1,0 +1,13 @@
+{
+	"name": "easterner49",
+	"owner": {
+		"name": "easterner49"
+	},
+	"plugins": [
+		{
+			"name": "cc-skill-metrics",
+			"source": "./",
+			"description": "Per-skill and per-agent token & time metrics for Claude Code"
+		}
+	]
+}

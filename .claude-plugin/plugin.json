@@ -1,0 +1,11 @@
+{
+	"name": "cc-skill-metrics",
+	"description": "Per-skill and per-agent token & time metrics for Claude Code",
+	"version": "0.1.0",
+	"author": {
+		"name": "easterner49"
+	},
+	"homepage": "https://github.com/easterner49/cc-skill-metrics",
+	"repository": "https://github.com/easterner49/cc-skill-metrics",
+	"license": "MIT"
+}
