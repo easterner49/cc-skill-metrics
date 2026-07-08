@@ -37,7 +37,7 @@ The repo is its own marketplace (`.claude-plugin/marketplace.json` at the root):
 
 ```bash
 claude plugin marketplace add easterner49/cc-skill-metrics
-claude plugin install cc-skill-metrics@easterner49
+claude plugin install cc-skill-metrics@cc-skill-metrics
 ```
 
 ## CLI usage (without the slash command)
