@@ -36,7 +36,7 @@ agents is required.
 The repo is its own marketplace (`.claude-plugin/marketplace.json` at the root):
 
 ```bash
-claude plugin marketplace add ~/workdir2/cc-skill-metrics   # or the GitHub URL once published
+claude plugin marketplace add easterner49/cc-skill-metrics
 claude plugin install cc-skill-metrics@easterner49
 ```
 
